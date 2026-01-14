@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Countdown Timer + AI Assistant — Shopify App 
 
 A minimal yet fully functional countdown timer application with AI-assisted configuration generation. Built with Python FastAPI, React, and Groq LLM.
@@ -246,3 +247,7 @@ python3.12 test_api.py
 - [Groq Console](https://console.groq.com)
 - [Shopify Dev Docs](https://shopify.dev/docs)
 - [Pydantic Validation](https://docs.pydantic.dev/latest/concepts/validators)
+=======
+# CountDownTimer-and-AI-Assistant-ShopifyApp
+A minimal yet fully functional countdown timer application with AI-assisted configuration generation. Built with Python FastAPI, React, and Groq LLM.
+>>>>>>> a5e8eafc70042ec5e59242cdc39551d4be6a16e8
