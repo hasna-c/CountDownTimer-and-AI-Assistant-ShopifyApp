@@ -1,0 +1,252 @@
+{
+  "0d7a1d8b-2ee1-413e-a546-67f923c68f5d": {
+    "id": "0d7a1d8b-2ee1-413e-a546-67f923c68f5d",
+    "shop_id": "demo-shop",
+    "name": "Test Timer",
+    "timer_type": "evergreen",
+    "start_date": null,
+    "end_date": null,
+    "duration_hours": 86400,
+    "targeting": {
+      "type": "all",
+      "product_ids": [],
+      "collection_ids": []
+    },
+    "customization": {
+      "position": "top",
+      "background_color": "#FF0000",
+      "text_color": "#FFFFFF",
+      "font_size": "16px",
+      "headline_text": "Limited Time!",
+      "urgency_text": "Hurry up"
+    },
+    "is_active": true,
+    "created_at": "2026-01-13T17:18:25.120270+00:00",
+    "updated_at": "2026-01-13T17:18:25.120270+00:00"
+  },
+  "57d51ff3-a619-493e-9501-a60787c588b4": {
+    "id": "57d51ff3-a619-493e-9501-a60787c588b4",
+    "shop_id": "demo-shop-123",
+    "name": "friday sales",
+    "timer_type": "fixed",
+    "start_date": "2026-01-13T22:53:00",
+    "end_date": "2026-01-14T22:53:00",
+    "duration_hours": null,
+    "targeting": {
+      "type": "all",
+      "product_ids": [],
+      "collection_ids": []
+    },
+    "customization": {
+      "position": "top",
+      "background_color": "#FF0000",
+      "text_color": "#FFFFFF",
+      "font_size": "16px",
+      "headline_text": "SPECIAL OFFER ENDS IN",
+      "urgency_text": ""
+    },
+    "is_active": true,
+    "created_at": "2026-01-13T17:24:02.634936+00:00",
+    "updated_at": "2026-01-13T17:24:02.634936+00:00"
+  },
+  "03d20394-13b1-4d0f-ad26-8fdbe3ee88c2": {
+    "id": "03d20394-13b1-4d0f-ad26-8fdbe3ee88c2",
+    "shop_id": "demo-shop",
+    "name": "Test Timer",
+    "timer_type": "evergreen",
+    "start_date": null,
+    "end_date": null,
+    "duration_hours": 86400,
+    "targeting": {
+      "type": "all",
+      "product_ids": [],
+      "collection_ids": []
+    },
+    "customization": {
+      "position": "top",
+      "background_color": "#FF0000",
+      "text_color": "#FFFFFF",
+      "font_size": "16px",
+      "headline_text": "Limited Time!",
+      "urgency_text": "Hurry up"
+    },
+    "is_active": true,
+    "created_at": "2026-01-13T17:27:50.332022+00:00",
+    "updated_at": "2026-01-13T17:27:50.332022+00:00"
+  },
+  "33992c01-2592-4176-9759-e7623dcbd51c": {
+    "id": "33992c01-2592-4176-9759-e7623dcbd51c",
+    "shop_id": "demo-shop-123",
+    "name": "flash sale",
+    "timer_type": "fixed",
+    "start_date": "2026-01-14T09:32:00",
+    "end_date": "2026-01-16T09:32:00",
+    "duration_hours": null,
+    "targeting": {
+      "type": "all",
+      "product_ids": [],
+      "collection_ids": []
+    },
+    "customization": {
+      "position": "top",
+      "background_color": "#FF0000",
+      "text_color": "#FFFFFF",
+      "font_size": "16px",
+      "headline_text": "SPECIAL OFFER ENDS IN",
+      "urgency_text": ""
+    },
+    "is_active": true,
+    "created_at": "2026-01-14T04:03:03.942754+00:00",
+    "updated_at": "2026-01-14T04:03:03.942754+00:00"
+  },
+  "54150f9a-6ca6-4561-99ac-d58e79854023": {
+    "id": "54150f9a-6ca6-4561-99ac-d58e79854023",
+    "shop_id": "demo-shop-123",
+    "name": "sneakers",
+    "timer_type": "evergreen",
+    "start_date": null,
+    "end_date": null,
+    "duration_hours": 86400,
+    "targeting": {
+      "type": "all",
+      "product_ids": [],
+      "collection_ids": []
+    },
+    "customization": {
+      "position": "top",
+      "background_color": "#FF0000",
+      "text_color": "#FFFFFF",
+      "font_size": "16px",
+      "headline_text": "Limited Time Offer!",
+      "urgency_text": "Don't miss out"
+    },
+    "is_active": true,
+    "created_at": "2026-01-14T04:03:40.266146+00:00",
+    "updated_at": "2026-01-14T04:03:40.266146+00:00"
+  },
+  "33daf308-8ffe-4e15-94a2-9291bcb4bc6f": {
+    "id": "33daf308-8ffe-4e15-94a2-9291bcb4bc6f",
+    "shop_id": "demo-shop-123",
+    "name": "Wireless headphone",
+    "timer_type": "evergreen",
+    "start_date": null,
+    "end_date": null,
+    "duration_hours": 86400,
+    "targeting": {
+      "type": "all",
+      "product_ids": [],
+      "collection_ids": []
+    },
+    "customization": {
+      "position": "top",
+      "background_color": "#FF0000",
+      "text_color": "#FFFFFF",
+      "font_size": "16px",
+      "headline_text": "Limited Time Offer!",
+      "urgency_text": "Don't miss out"
+    },
+    "is_active": true,
+    "created_at": "2026-01-14T16:23:17.231112+00:00",
+    "updated_at": "2026-01-14T16:23:17.231112+00:00"
+  },
+  "f32a3b68-9890-478e-b469-ce88db97b93b": {
+    "id": "f32a3b68-9890-478e-b469-ce88db97b93b",
+    "shop_id": "demo-shop-123",
+    "name": "Nike trendy shoes",
+    "timer_type": "evergreen",
+    "start_date": null,
+    "end_date": null,
+    "duration_hours": 86400,
+    "targeting": {
+      "type": "all",
+      "product_ids": [],
+      "collection_ids": []
+    },
+    "customization": {
+      "position": "top",
+      "background_color": "#FF0000",
+      "text_color": "#FFFFFF",
+      "font_size": "16px",
+      "headline_text": "Limited Time Offer!",
+      "urgency_text": "Don't miss out"
+    },
+    "is_active": true,
+    "created_at": "2026-01-14T17:13:56.426366+00:00",
+    "updated_at": "2026-01-14T17:13:56.426366+00:00"
+  },
+  "05689e24-9808-4d58-823c-5871399e882c": {
+    "id": "05689e24-9808-4d58-823c-5871399e882c",
+    "shop_id": "demo-shop-123",
+    "name": "chokers",
+    "timer_type": "evergreen",
+    "start_date": null,
+    "end_date": null,
+    "duration_hours": 86400,
+    "targeting": {
+      "type": "all",
+      "product_ids": [],
+      "collection_ids": []
+    },
+    "customization": {
+      "position": "top",
+      "background_color": "#FF0000",
+      "text_color": "#FFFFFF",
+      "font_size": "16px",
+      "headline_text": "Limited Time Offer!",
+      "urgency_text": "Don't miss out"
+    },
+    "is_active": true,
+    "created_at": "2026-01-14T17:19:25.770845+00:00",
+    "updated_at": "2026-01-14T17:19:25.770845+00:00"
+  },
+  "31873d4c-c009-4a99-83c7-74b15e1fa370": {
+    "id": "31873d4c-c009-4a99-83c7-74b15e1fa370",
+    "shop_id": "demo-shop-123",
+    "name": "flash sale",
+    "timer_type": "fixed",
+    "start_date": "2026-01-14T22:50:00",
+    "end_date": "2026-01-14T22:51:00",
+    "duration_hours": null,
+    "targeting": {
+      "type": "all",
+      "product_ids": [],
+      "collection_ids": []
+    },
+    "customization": {
+      "position": "top",
+      "background_color": "#FF0000",
+      "text_color": "#FFFFFF",
+      "font_size": "16px",
+      "headline_text": "SPECIAL OFFER ENDS IN",
+      "urgency_text": ""
+    },
+    "is_active": true,
+    "created_at": "2026-01-14T17:20:36.529085+00:00",
+    "updated_at": "2026-01-14T17:20:36.529085+00:00"
+  },
+  "e7553067-6bcf-46e6-8404-92f129ca3b0d": {
+    "id": "e7553067-6bcf-46e6-8404-92f129ca3b0d",
+    "shop_id": "demo-shop-123",
+    "name": "Limited Edition Denim",
+    "timer_type": "evergreen",
+    "start_date": null,
+    "end_date": null,
+    "duration_hours": 86400,
+    "targeting": {
+      "type": "all",
+      "product_ids": [],
+      "collection_ids": []
+    },
+    "customization": {
+      "position": "top",
+      "background_color": "#FF0000",
+      "text_color": "#FFFFFF",
+      "font_size": "16px",
+      "headline_text": "Limited Time Offer!",
+      "urgency_text": "Don't miss out"
+    },
+    "is_active": true,
+    "created_at": "2026-01-14T17:52:15.054826+00:00",
+    "updated_at": "2026-01-14T17:52:15.054826+00:00"
+  }
+}

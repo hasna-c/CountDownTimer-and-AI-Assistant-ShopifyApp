@@ -1,0 +1,71 @@
+# =========================
+# OS / Editor junk
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.env.*
+venv/
+.venv/
+env/
+ENV/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+coverage/
+htmlcov/
+
+# =========================
+# FastAPI / Backend
+# =========================
+backend/.env
+backend/__pycache__/
+backend/*.log
+
+# Persistent storage (optional)
+# Uncomment if you DON'T want timer data committed
+# timers_data.json
+
+# =========================
+# Node / React
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.env.local
+frontend/.env.*
+frontend/.cache/
+
+# =========================
+# Build / Runtime artifacts
+# =========================
+*.log
+*.pid
+*.seed
+*.tmp
+
+# =========================
+# Test artifacts
+# =========================
+.pytest_cache/
+test-results/
+coverage.xml
+
