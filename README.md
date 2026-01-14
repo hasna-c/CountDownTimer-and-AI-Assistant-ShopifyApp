@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Countdown Timer + AI Assistant — Shopify App 
 
 A minimal yet fully functional countdown timer application with AI-assisted configuration generation. Built with Python FastAPI, React, and Groq LLM.
@@ -78,6 +78,7 @@ Sonner                → Toast notifications
 
 1. **Clone & Install**
 ```bash
+git clone https://github.com/hasna-c/CountDownTimer-and-AI-Assistant-ShopifyApp.git
 cd CountdownTimer
 pip install -r backend/requirements.txt
 cd frontend && npm install && cd ..
